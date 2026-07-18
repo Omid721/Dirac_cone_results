@@ -1,0 +1,457 @@
+{
+    "square": {
+      "scan": {
+        "Lx80Ly6": {
+          "U9_B0.5_m2": [
+            "scan_layout.png",
+            "scan_nolayout.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m-1": [
+            "Delta.png",
+            "Ntot.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m-0.75": [
+            "Delta.png",
+            "Ntot.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m-0.5": [
+            "Ntot.png",
+            "dndn_scan.png",
+            "pairing.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m-0.25": [
+            "Delta.png",
+            "Ntot.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m-0.15": [
+            "NoPin_data_sweep13_Delta.png",
+            "NoPin_data_sweep13_Ntot.png",
+            "NoPin_data_sweep13_dndn_scan.png",
+            "NoPin_data_sweep13_profiles.png",
+            "NoPin_data_sweep13_spin_profiles.png"
+          ],
+          "U9_B0.5_m0": [
+            "Delta.png",
+            "Ntot.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m0.15": [
+            "NoPin_data_sweep13_Delta.png",
+            "NoPin_data_sweep13_Ntot.png",
+            "NoPin_data_sweep13_dndn_scan.png",
+            "NoPin_data_sweep13_profiles.png",
+            "NoPin_data_sweep13_spin_profiles.png"
+          ],
+          "U9_B0.5_m0.25": [
+            "Delta.png",
+            "Ntot.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.5_m0.5": [
+            "Delta.png",
+            "Ntot.png",
+            "dndn_scan.png",
+            "profiles.png",
+            "spin_profiles.png"
+          ],
+          "U9_B0.25_m0": [
+            "dndn_scan.png"
+          ],
+          "U9_B0.75_m0": [
+            "NoPin_data.png"
+          ],
+          "U9_B1.5_m0": [
+            "NoPin_data.png"
+          ],
+          "U6_B0.25_m0": [
+            "NoPin_data.png"
+          ],
+          "U6_B0.75_m0": [
+            "NoPin_data.png"
+          ],
+          "U6_B1.5_m0": [
+            "NoPin_data.png"
+          ]
+        }
+      },
+      "non-scan": {
+        "Lx80Ly6": {
+          "U9_B0.5_m0_mu0.04_pinp+ip": {
+            "sweeps": [
+              "sweep0_dndn.png",
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png",
+              "sweep19_dndn.png",
+              "sweep20_dndn.png",
+              "sweep21_dndn.png",
+              "sweep22_dndn.png",
+              "sweep23_dndn.png",
+              "sweep24_dndn.png",
+              "sweep25_dndn.png",
+              "sweep26_dndn.png",
+              "sweep27_dndn.png",
+              "sweep28_dndn.png",
+              "sweep29_dndn.png",
+              "sweep32_dndn.png",
+              "sweep33_dndn.png",
+              "sweep34_dndn.png"
+            ]
+          },
+          "U9_B0.5_m0_mu0.04_pinp-ip": {
+            "sweeps": [
+              "sweep0_dndn.png",
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png",
+              "sweep19_dndn.png",
+              "sweep20_dndn.png",
+              "sweep21_dndn.png",
+              "sweep22_dndn.png",
+              "sweep23_dndn.png",
+              "sweep24_dndn.png",
+              "sweep25_dndn.png",
+              "sweep26_dndn.png",
+              "sweep27_dndn.png",
+              "sweep28_dndn.png",
+              "sweep29_dndn.png",
+              "sweep32_dndn.png",
+              "sweep33_dndn.png",
+              "sweep34_dndn.png"
+            ]
+          },
+          "U9_B0.5_m0_mu0.04_pins": {
+            "sweeps": [
+              "sweep0_dndn.png",
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png",
+              "sweep19_dndn.png",
+              "sweep20_dndn.png",
+              "sweep21_dndn.png",
+              "sweep22_dndn.png",
+              "sweep23_dndn.png",
+              "sweep24_dndn.png",
+              "sweep25_dndn.png",
+              "sweep26_dndn.png",
+              "sweep27_dndn.png",
+              "sweep28_dndn.png",
+              "sweep29_dndn.png",
+              "sweep32_dndn.png",
+              "sweep33_dndn.png",
+              "sweep34_dndn.png"
+            ]
+          },
+          "U9_B0.5_m2_mu-2.1_pinp-ip": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png",
+              "sweep19_dndn.png",
+              "sweep20_dndn.png",
+              "sweep21_dndn.png",
+              "sweep22_dndn.png",
+              "sweep23_dndn.png",
+              "sweep24_dndn.png",
+              "sweep25_dndn.png",
+              "sweep26_dndn.png",
+              "sweep27_dndn.png",
+              "sweep28_dndn.png",
+              "sweep29_dndn.png",
+              "sweep30_dndn.png",
+              "sweep31_dndn.png",
+              "sweep32_dndn.png",
+              "sweep33_dndn.png",
+              "sweep45_dndn.png"
+            ]
+          },
+          "U9_B0.5_m2_mu-2.1_pinp+ip": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png",
+              "sweep19_dndn.png",
+              "sweep20_dndn.png",
+              "sweep21_dndn.png",
+              "sweep22_dndn.png",
+              "sweep23_dndn.png",
+              "sweep24_dndn.png",
+              "sweep25_dndn.png",
+              "sweep26_dndn.png",
+              "sweep27_dndn.png",
+              "sweep28_dndn.png",
+              "sweep29_dndn.png",
+              "sweep30_dndn.png",
+              "sweep31_dndn.png",
+              "sweep32_dndn.png",
+              "sweep33_dndn.png",
+              "sweep45_dndn.png"
+            ]
+          },
+          "U6_B0.5_m0_mu0_pinNone": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep4_dndn.png",
+              "sweep8_dndn.png",
+              "sweep12_dndn.png",
+              "sweep16_dndn.png",
+              "sweep20_dndn.png",
+              "sweep24_dndn.png",
+              "sweep28_dndn.png",
+              "sweep32_dndn.png",
+              "sweep36_dndn.png",
+              "sweep40_dndn.png",
+              "sweep44_dndn.png",
+              "sweep48_dndn.png",
+              "sweep52_dndn.png",
+              "sweep56_dndn.png",
+              "sweep60_dndn.png"
+            ]
+          }
+        },
+        "Lx80Ly4":{
+          "U6_B0.5_m0_mu0_pinNone": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep4_dndn.png",
+              "sweep8_dndn.png",
+              "sweep12_dndn.png",
+              "sweep16_dndn.png",
+              "sweep20_dndn.png",
+              "sweep24_dndn.png",
+              "sweep28_dndn.png",
+              "sweep32_dndn.png",
+              "sweep36_dndn.png",
+              "sweep40_dndn.png",
+              "sweep44_dndn.png",
+              "sweep48_dndn.png",
+              "sweep52_dndn.png",
+              "sweep56_dndn.png",
+              "sweep60_dndn.png",
+              "sweep40_dndn.png",
+              "sweep44_dndn.png",
+              "sweep48_dndn.png",
+              "sweep52_dndn.png",
+              "sweep56_dndn.png",
+              "sweep60_dndn.png",
+              "sweep64_dndn.png",
+              "sweep68_dndn.png",
+              "sweep72_dndn.png",
+              "sweep76_dndn.png",
+              "sweep80_dndn.png",
+              "sweep84_dndn.png",
+              "sweep88_dndn.png",
+              "sweep92_dndn.png"
+            ]
+          }
+        },
+        "Lx80Ly8":{
+          "U6_B0.5_m0_mu0_pinNone": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep4_dndn.png",
+              "sweep8_dndn.png",
+              "sweep12_dndn.png",
+              "sweep16_dndn.png",
+              "sweep20_dndn.png",
+              "sweep24_dndn.png",
+              "sweep28_dndn.png",
+              "sweep32_dndn.png",
+              "sweep36_dndn.png",
+              "sweep40_dndn.png",
+              "sweep44_dndn.png",
+              "sweep48_dndn.png",
+              "sweep52_dndn.png",
+              "sweep56_dndn.png",
+              "sweep60_dndn.png",
+              "sweep40_dndn.png",
+              "sweep44_dndn.png",
+              "sweep48_dndn.png",
+              "sweep52_dndn.png",
+              "sweep56_dndn.png",
+              "sweep60_dndn.png",
+              "sweep64_dndn.png",
+              "sweep68_dndn.png",
+              "sweep72_dndn.png"
+            ]
+          }
+        }
+      }
+    },
+  
+    "tilted": {
+      "scan": {
+        "Lx80Ly6": {
+          "U12_B0.5_m9": [
+            "NoPin_data_sweep7_dndn_scan.png"
+          ],
+          "U9_B0.5_m0": [
+            "NoPin_data_sweep8_dndn_scan.png"
+          ],
+          "U9_B0.5_m6": [
+            "NoPin_data_sweep7_dndn_scan.png"
+          ]
+        }
+      },
+  
+      "non-scan": {
+        "Lx80Ly6": {
+          "U9_B0.5_m0_mu0.04_pinp-ip": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png"
+            ]
+          },
+        "U9_B0.5_m2_mu-2.1_pinp-ip": {
+            "sweeps": [
+              "sweep1_dndn.png",
+              "sweep2_dndn.png",
+              "sweep3_dndn.png",
+              "sweep4_dndn.png",
+              "sweep5_dndn.png",
+              "sweep6_dndn.png",
+              "sweep7_dndn.png",
+              "sweep8_dndn.png",
+              "sweep9_dndn.png",
+              "sweep10_dndn.png",
+              "sweep11_dndn.png",
+              "sweep12_dndn.png",
+              "sweep13_dndn.png",
+              "sweep14_dndn.png",
+              "sweep15_dndn.png",
+              "sweep16_dndn.png",
+              "sweep17_dndn.png",
+              "sweep18_dndn.png",
+              "sweep19_dndn.png",
+              "sweep20_dndn.png",
+              "sweep21_dndn.png",
+              "sweep22_dndn.png",
+              "sweep23_dndn.png",
+              "sweep24_dndn.png",
+              "sweep25_dndn.png",
+              "sweep26_dndn.png",
+              "sweep27_dndn.png",
+              "sweep28_dndn.png",
+              "sweep29_dndn.png",
+              "sweep30_dndn.png",
+              "sweep31_dndn.png",
+              "sweep32_dndn.png",
+              "sweep33_dndn.png"
+            ]
+          }
+        }
+      }
+    }
+  }

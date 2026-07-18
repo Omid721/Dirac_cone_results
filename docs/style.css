@@ -1,0 +1,391 @@
+/* Color Palette & Global Variables */
+:root {
+    --bg-app: #121212;
+    --bg-card: #1e1e1e;
+    --text-main: #f0f0f0;
+    --text-muted: #aaaaaa;
+    --border-color: #333333;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --accent-red: #ef4444;
+    --accent-blue: #06b6d4;
+    --banner-bg: #2d3748;
+    --shadow: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="light"] {
+    --bg-app: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --accent-red: #dc2626;
+    --accent-blue: #0891b2;
+    --banner-bg: #edf2f7;
+    --shadow: rgba(0, 0, 0, 0.05);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-app);
+    color: var(--text-main);
+    transition: background-color 0.3s, color 0.3s;
+    line-height: 1.5;
+}
+
+.app-header {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 2rem;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app-container {
+
+    width: 100%;
+
+    max-width: none;
+
+    margin: 2rem auto;
+
+    padding: 0 2rem;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2rem;
+
+}
+
+/* Container Cards Layout */
+.control-card, .plot-card, .results-card {
+    width: 100%;
+}
+
+h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* Form inputs styling */
+.selectors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+select, input[type="range"] {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 6px;
+    background-color: var(--bg-app);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    font-size: 1rem;
+    outline: none;
+}
+
+select:focus {
+    border-color: var(--primary);
+}
+
+.plot-instruction {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+}
+
+#phaseDiagramPlot {
+    width: 100%;
+    height: 450px;
+}
+
+/* Results Display Elements */
+.hidden {
+    display: none !important;
+}
+
+.results-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.path-banner {
+    background-color: var(--banner-bg);
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-family: monospace;
+    word-break: break-all;
+    font-size: 0.9rem;
+    border-left: 4px solid var(--primary);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    margin: 1.5rem 0;
+}
+
+/* Workflow Mode 1: Galleries */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.gallery-item {
+    background-color: var(--bg-app);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-2px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+    display: block;
+    background: #000;
+}
+
+.gallery-item a {
+    display: block;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--primary);
+    text-decoration: none;
+    word-break: break-all;
+}
+
+/* Workflow Mode 2: Dynamic Players */
+/* Workflow Mode 2: Dynamic Players */
+
+.player-container {
+
+    width: 100%;
+
+    max-width: none;
+
+    height: 85vh;
+
+    margin: 1.5rem 0 0 0;
+
+    background-color: var(--bg-app);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 8px;
+
+    padding: 1rem;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+/* Large image viewer */
+
+.player-display {
+
+    position: relative;
+
+    width: 100%;
+
+    flex: 1;
+
+    min-height: 0;
+
+    background-color: #000;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Image fills available space */
+.player-display img {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: contain;
+}
+/* Counter overlay */
+.frame-counter {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background-color: rgba(0,0,0,0.75);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+/* Controls */
+.player-controls {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+.control-row {
+    display: flex;
+    width: 100%;
+    gap: 0.75rem;
+    justify-content: center;
+}
+.inline-inputs {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.flex-grow {
+    flex-grow: 1;
+}
+#frameSlider {
+    width: 100%;
+}
+
+
+
+
+
+/* Utilities / Buttons */
+.btn {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background-color: var(--border-color);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Enlarge Link & Empty States */
+.enlarge-link {
+    display: block;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.enlarge-link:hover {
+    text-decoration: underline;
+    color: var(--primary-hover);
+}
+
+.no-data {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--text-muted);
+    font-style: italic;
+    padding: 2rem;
+}
+
+/* Variant Selector Container for Player Pinning Symmetries */
+.variant-selector-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.variant-label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.variant-selector-container .btn-group {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.variant-btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+    transition: all 0.2s ease;
+}
+
+.variant-btn.btn-active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+.variant-btn.btn-active:hover {
+    background-color: var(--primary-hover);
+}
