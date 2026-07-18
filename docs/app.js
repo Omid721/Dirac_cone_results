@@ -121,7 +121,7 @@ window.addEventListener('DOMContentLoaded', async () => {
 // Fetch metadata.json or load local fallback
 async function fetchMetadata() {
     try {
-        const response = await fetch('../results/metadata.json');
+        const response = await fetch('results/metadata.json');
         if (response.ok) {
             metadata = await response.json();
             console.log("Metadata loaded successfully from results/metadata.json");
@@ -415,7 +415,7 @@ function handlePointSelection(point) {
     const U = uSelect.value;
     const B = bSelect.value;
 
-    let relativePath = `../results/${geom}/${point.mode}/${dims}/`;
+    let relativePath = `results/${geom}/${point.mode}/${dims}/`;
 
     if (point.mode === 'scan') {
         // Robust matching fallback: find all folders with same physical markers
