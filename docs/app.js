@@ -28,6 +28,9 @@ const SCAN_MU_MAP = {
 // Global metadata store (parsed from results/metadata.json or fallback)
 let metadata = null;
 
+// Array of unique configurations compiled from metadata
+let uniqueConfigs = [];
+
 // Player states
 let currentPlaybackInterval = null;
 let currentSweepFrames = [];
@@ -133,13 +136,19 @@ async function fetchMetadata() {
         console.warn("CORS/Fetch restriction detected. Operating with robust local data fallbacks.");
         metadata = FALLBACK_METADATA;
     }
+
+    if (metadata) {
+        compileUniqueConfigs();
+        updateCascadingDropdowns();
+    }
 }
 
 // Set up control listeners
 function initEventListeners() {
     const configSelectors = [geometrySelect, dimensionsSelect, uSelect, bSelect];
     configSelectors.forEach(select => {
-        select.addEventListener('change', () => {
+        select.addEventListener('change', (e) => {
+            updateCascadingDropdowns(e.target.id);
             resetViewer();
             renderPhaseDiagram();
         });
@@ -185,6 +194,90 @@ function toggleTheme() {
     html.setAttribute('data-theme', nextTheme);
     themeToggleBtn.textContent = nextTheme === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode';
     renderPhaseDiagram();
+}
+
+/**
+ * Compiles all unique parameter combinations from metadata for cascading dropdowns
+ */
+function compileUniqueConfigs() {
+    uniqueConfigs = [];
+    if (!metadata) return;
+
+    for (const geom in metadata) {
+        for (const mode in metadata[geom]) {
+            for (const dims in metadata[geom][mode]) {
+                const folders = Object.keys(metadata[geom][mode][dims]);
+                folders.forEach(folder => {
+                    const parsed = (mode === 'scan') ? parseScanFolder(folder) : parseNonScanFolder(folder);
+                    if (parsed) {
+                        uniqueConfigs.push({
+                            geometry: geom,
+                            dimensions: dims,
+                            u: parsed.u,
+                            b: parsed.b
+                        });
+                    }
+                });
+            }
+        }
+    }
+}
+
+/**
+ * Updates dropdown options based on current selections (cascading logic)
+ */
+function updateCascadingDropdowns(sourceId = null) {
+    if (!metadata || uniqueConfigs.length === 0) return;
+
+    const currentGeom = geometrySelect.value;
+    const currentDims = dimensionsSelect.value;
+    const currentU = uSelect.value;
+    const currentB = bSelect.value;
+
+    // 1. Update Geometry (available in entire dataset)
+    const geoms = [...new Set(uniqueConfigs.map(c => c.geometry))].sort();
+    populateDropdown(geometrySelect, geoms, currentGeom);
+
+    // 2. Update Dimensions (filtered by Geometry)
+    const dimsOptions = [...new Set(uniqueConfigs
+        .filter(c => c.geometry === geometrySelect.value)
+        .map(c => c.dimensions))].sort();
+    populateDropdown(dimensionsSelect, dimsOptions, currentDims);
+
+    // 3. Update U (filtered by Geometry + Dimensions)
+    const uOptions = [...new Set(uniqueConfigs
+        .filter(c => c.geometry === geometrySelect.value && c.dimensions === dimensionsSelect.value)
+        .map(c => c.u))].sort((a, b) => parseFloat(a) - parseFloat(b));
+    populateDropdown(uSelect, uOptions, currentU);
+
+    // 4. Update B (filtered by Geometry + Dimensions + U)
+    const bOptions = [...new Set(uniqueConfigs
+        .filter(c => c.geometry === geometrySelect.value && 
+                     c.dimensions === dimensionsSelect.value && 
+                     c.u === uSelect.value)
+        .map(c => c.b))].sort((a, b) => parseFloat(a) - parseFloat(b));
+    populateDropdown(bSelect, bOptions, currentB);
+}
+
+/**
+ * Helper to update a <select> element's options while preserving selection if possible
+ */
+function populateDropdown(selectEl, options, preferredValue) {
+    const previousValue = preferredValue || selectEl.value;
+    selectEl.innerHTML = '';
+    
+    options.forEach(opt => {
+        const option = document.createElement('option');
+        option.value = opt;
+        option.textContent = opt;
+        if (opt === previousValue) option.selected = true;
+        selectEl.appendChild(option);
+    });
+
+    // If previous value is gone, default to first option
+    if (options.length > 0 && !options.includes(selectEl.value)) {
+        selectEl.selectedIndex = 0;
+    }
 }
 
 // Reset viewer states
